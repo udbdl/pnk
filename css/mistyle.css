@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eff4fb;
+  color: #102a43;
+}
+
+#frmusuario,
+#grillausuario {
+  max-width: 1120px;
+  margin: 0 auto 24px;
+  padding: 0 16px;
+}
+
+.card {
+  border: 1px solid #d2dce6;
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+.card-header {
+  background-color: #0d4d8b;
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 18px 18px 0 0;
+  padding: 18px 24px;
+}
+
+.card-body {
+  padding: 24px;
+}
+
+.espaciodecampos {
+  margin-bottom: 18px;
+}
+
+.form-control {
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  padding: 12px 14px;
+  box-shadow: none;
+}
+
+.form-control:focus {
+  border-color: #0d4d8b;
+  box-shadow: 0 0 0 0.15rem rgba(13, 77, 139, 0.12);
+}
+
+.btn {
+  border-radius: 999px;
+  padding: 10px 24px;
+  font-weight: 700;
+}
+
+#frmusuario .btn,
+#grillausuario .btn {
+  min-width: 130px;
+}
+
+.table {
+  background-color: #ffffff;
+}
+
+.table thead th {
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.table tbody tr:hover {
+  background-color: #f8fbff;
+}
+
+.badge {
+  border-radius: 999px;
+  padding: 0.5rem 0.8rem;
+}
+
+@media (max-width: 767px) {
+  .card-body {
+    padding: 18px;
+  }
+
+  .espaciodecampos {
+    margin-bottom: 14px;
+  }
+}
